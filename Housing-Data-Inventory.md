@@ -9,11 +9,11 @@ Quebec\
 Ontario\
 Manitoba\
 Alberta\
-British Columbia\
+British Columbia
 
 # Topic
 Rental\
 Social and affordable\
-Sales and transactions\
+Sales and transactions
 
 
